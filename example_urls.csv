@@ -1,0 +1,4 @@
+# One entry per line: a redirect URL, optionally followed by ",guessed-org/guessed-repo"
+# if you already have a name guessed from context and want it checked against the real one.
+https://zorcha.com/l/abc123?c=xyz&iu=someuser
+https://zorcha.com/l/def456?c=xyz&iu=someuser,ai-job-search-dev/ai-job-search
